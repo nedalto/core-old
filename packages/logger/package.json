@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@nedalto/contract": "*",
-    "rotating-file-stream": "^3.2.10"
+    "rotating-file-stream": "^4.0.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.5"
